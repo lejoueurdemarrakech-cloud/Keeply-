@@ -1,6 +1,6 @@
 "use client";
 import { Command } from "cmdk";
-import { Aperture, Bot, Calculator, ClipboardCheck, Gauge, HeartPulse, Inbox, Keyboard, ListChecks, LogOut, Megaphone, Monitor, Moon, MoreHorizontal, Music2, Plug, Plus, Radar, Search, Settings, Share2, Star, Store, Sun, TrendingUp, WalletCards, Wrench, X } from "lucide-react";
+import { Aperture, Bot, Calculator, ClipboardCheck, Gauge, HeartPulse, Inbox, Keyboard, ListChecks, LogOut, MailCheck, Megaphone, Monitor, Moon, MoreHorizontal, Music2, Plug, Plus, Radar, Search, Settings, Share2, Star, Store, Sun, TrendingUp, WalletCards, Wrench, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
@@ -39,6 +39,7 @@ const GROUPS: { label: string; items: NavItem[] }[] = [
     label: "Croissance",
     items: [
       { href: "/prospection", label: "Prospection", icon: <Radar />, badge: "prospects" },
+      { href: "/centre-mail", label: "Centre de mail", icon: <MailCheck /> },
       { href: "/harvey", label: "Harvey", icon: <Bot /> },
     ],
   },
